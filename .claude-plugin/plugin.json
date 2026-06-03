@@ -1,0 +1,28 @@
+{
+  "name": "agent-video-watch",
+  "version": "0.1.0",
+  "description": "Watch YouTube videos with adaptive frame sampling + transcription tuned per video type.",
+  "author": {
+    "name": "AndrewK404"
+  },
+  "license": "MIT",
+  "homepage": "https://github.com/AndrewK404/agent-video-watch",
+  "skills": [
+    "skills/yt-watch"
+  ],
+  "commands": [
+    "commands/watch.md",
+    "commands/watch-plan.md"
+  ],
+  "mcpServers": {
+    "ytwatch": {
+      "command": "uv",
+      "args": [
+        "--directory",
+        "${CLAUDE_PLUGIN_ROOT}/mcp-server",
+        "run",
+        "ytwatch"
+      ]
+    }
+  }
+}
